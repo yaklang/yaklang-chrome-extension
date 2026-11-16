@@ -4,6 +4,11 @@
 
 <h1 align="center">Yakit Browser Agent</h1>
 
+> [!NOTE]
+> Yakit Browser Agent 的源码与发布流程已迁入 [YTray 的 `browser-extension/` 目录](https://github.com/yaklang/ytray/tree/main/browser-extension)。后续开发和问题反馈请移步 [YTray](https://github.com/yaklang/ytray/issues)。
+>
+> 从 [0.2.11](https://github.com/yaklang/ytray/releases/tag/extension-v0.2.11) 起，插件由 YTray 仓库发布。已安装用户可继续通过原有 [OSS 更新地址](https://aliyun-oss.yaklang.com/chrome-extension/manifest.json) 升级。此仓库保留历史记录。
+
 <p align="center">
   面向真实浏览器上下文的安全测试与 AI Agent 协作扩展
 </p>
